@@ -1,0 +1,4 @@
+month,status,expected,valid,columns,missing_slots,reason,sha256,station_id,source_file
+1979-07,partial,31,30,31,1979-07-01,missing or invalid temperature,fa4eb8f551c6f08ad53702c1dca700d0352f0c78bc8364bc43e107ffbefaffcf,466920,data/raw/taipei_temperature/466920-1979-07.csv
+1979-08,partial,31,30,31,1979-08-01,missing or invalid temperature,8b2489bb0cbd2923b934dce6924d42c9b35136ae41562a5bc9a558ac090581a5,466920,data/raw/taipei_temperature/466920-1979-08.csv
+1979-09,partial,30,29,31,1979-09-01,missing or invalid temperature,72146f23473dfe51cfc35929d36fc6b243aa104bfa154da881ecbbc00cdda550,466920,data/raw/taipei_temperature/466920-1979-09.csv

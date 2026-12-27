@@ -1,0 +1,6 @@
+sample,method,track_type,cold_surge,no_cold_surge,total,numerator,denominator,excluded,probability,percentage,changed_vs_A,changed_ids,mean_days,exposure_days
+available,A,Southward,48,67,115,48,115,0,0.41739130434782606,41.73913,0,,8,920
+available,A,Eastward,10,17,27,10,27,0,0.37037037037037035,37.037037,0,,8,216
+available,A,Stationary,36,47,83,36,83,0,0.43373493975903615,43.373494,0,,8,664
+available,A,Omission,17,27,44,17,44,0,0.38636363636363635,38.636364,0,,8,352
+available,A,Total,111,158,269,111,269,0,0.41263940520446096,41.263941,0,,8,2152

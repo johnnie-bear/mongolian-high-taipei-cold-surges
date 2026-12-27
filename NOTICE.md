@@ -1,0 +1,7 @@
+# Sources, attribution and scope
+
+- **Taipei observations.** Central Weather Administration, Taiwan, [CODiS station data](https://codis.cwa.gov.tw/StationData). Monthly daily reports supplied the official daily minimum. Hourly air temperature came from single-variable monthly reports. Credit the agency and retain source information when reusing the data. See the [CWA open data declaration and exceptions](https://www.cwa.gov.tw/V8/C/information.html).
+- **Track data and Figure S1.** Chang, C.-Y., and K.-C. Ko (2026). Interdecadal Change in the Movement Tracks Patterns of the Winter Mongolian High. Atmospheric Sciences, 54. [DOI](https://doi.org/10.53106/025400022026115401002). Figure S1 reproduces the published Fig. 7a–b, p. 131. The research used a supplied ERA5-based case archive. The original archive and article are excluded. Permission to redistribute the reproduced panels and case-level derivatives has not been independently verified. Confirm the applicable terms before public release.
+- **Cold surge identification.** Lu, M.-M., and S.-Y. Lee (2009). Cold Surges in Taiwan – A Critique of Using Taipei Station Temperature Only to Define the Events. Atmospheric Sciences, 37(1), 1–10. [Article](https://mopl.as.ntu.edu.tw/web/ASJ/37/37-1-1.pdf). The extreme-cold screen and revised retreat criterion are study-specific modifications.
+
+No project-wide license has been selected. No rights to third-party material are granted by this repository. See page 80 of the supplement for the full bibliography.

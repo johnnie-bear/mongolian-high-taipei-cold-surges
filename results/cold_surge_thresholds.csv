@@ -1,0 +1,5 @@
+variable,percentile,threshold_c,operator,n,excluded,qualifying_days,proportion,ties
+Tmin,PR10,11.5,<,6353,0,618,0.09727687706595309,31
+Tmin,PR20,13.0,>,6353,0,5050,0.794900047221785,64
+D48,PR90,3.6,>=,6353,0,664,0.10451755076341886,41
+R24,PR90,2.2,>=,6353,0,655,0.10310089721391469,59

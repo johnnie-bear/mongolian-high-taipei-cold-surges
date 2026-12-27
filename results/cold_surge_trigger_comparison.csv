@@ -1,0 +1,13 @@
+season,rule,trigger_type,n,retained,removed,retention_pct,first_low_after_trigger,later_pct,onset_only_low
+NDJFM,A,low_only,77,77,0,100.0,0,0.0,0
+NDJFM,A,rapid_drop_only,427,51,376,11.943794,51,11.943794,0
+NDJFM,A,both,97,97,0,100.0,0,0.0,0
+NDJFM,B,low_only,74,74,0,100.0,0,0.0,0
+NDJFM,B,rapid_drop_only,343,63,280,18.367347,63,18.367347,0
+NDJFM,B,both,88,88,0,100.0,0,0.0,0
+DJF,A,low_only,72,72,0,100.0,0,0.0,0
+DJF,A,rapid_drop_only,199,34,165,17.085427,34,17.085427,0
+DJF,A,both,83,83,0,100.0,0,0.0,0
+DJF,B,low_only,71,71,0,100.0,0,0.0,0
+DJF,B,rapid_drop_only,170,42,128,24.705882,42,24.705882,0
+DJF,B,both,76,76,0,100.0,0,0.0,0

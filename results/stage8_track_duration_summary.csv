@@ -1,0 +1,6 @@
+track_type,n,mean_hours,median_hours,min_hours,max_hours,mean_days,median_days,conflicts,internal_gaps,not_reaches_day_minus_2,not_reaches_day_plus_3,not_reaches_day_plus_5,not_reaches_day_plus_7,not_full_track_window_minus2_plus5,not_full_track_minus7_plus7
+Southward,115,100.95652173913044,96,42,192,4.206521739130435,4.0,1,0,51,96,112,115,114,115
+Eastward,27,131.55555555555554,126,66,240,5.481481481481481,5.25,2,0,10,13,21,27,23,27
+Stationary,83,69.83132530120481,66,24,138,2.9096385542168672,2.75,1,0,56,83,83,83,83,83
+Omission,44,106.0909090909091,105.0,36,246,4.420454545454546,4.375,0,0,20,34,43,44,43,44
+Total,269,95.2639405204461,90,24,246,3.9693308550185873,3.75,4,0,137,226,259,269,263,269

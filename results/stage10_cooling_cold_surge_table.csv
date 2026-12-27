@@ -1,0 +1,6 @@
+track_type,cooling_onset,cooling_no_onset,no_cooling_onset,no_cooling_no_onset,valid
+All,93,107,18,51,269
+Southward,46,55,2,12,115
+Eastward,6,9,4,8,27
+Stationary,26,21,10,26,83
+Omission,15,22,2,5,44

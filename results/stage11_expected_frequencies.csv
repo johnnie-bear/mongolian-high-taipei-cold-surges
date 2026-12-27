@@ -1,0 +1,17 @@
+event,track_type,status,observed,expected
+cooling,Southward,event,101,85.50185873605948
+cooling,Southward,no_event,14,29.49814126394052
+cooling,Eastward,event,15,20.074349442379184
+cooling,Eastward,no_event,12,6.925650557620818
+cooling,Stationary,event,47,61.71003717472119
+cooling,Stationary,no_event,36,21.28996282527881
+cooling,Omission,event,37,32.71375464684015
+cooling,Omission,no_event,7,11.28624535315985
+cold_surge,Southward,event,48,47.45353159851301
+cold_surge,Southward,no_event,67,67.54646840148699
+cold_surge,Eastward,event,10,11.141263940520446
+cold_surge,Eastward,no_event,17,15.858736059479554
+cold_surge,Stationary,event,36,34.24907063197026
+cold_surge,Stationary,no_event,47,48.75092936802974
+cold_surge,Omission,event,17,18.156133828996282
+cold_surge,Omission,no_event,27,25.843866171003718

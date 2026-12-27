@@ -1,0 +1,9 @@
+season,rule,method,n,trigger_retreat_same_day,active_conflict,shared_onset,immediate_retrigger,consecutive_triggers,retrigger_inside,tied_minimum,crosses_month,crosses_year,crosses_djf,crosses_ndjfm,includes_feb29,data_boundary,missing_uncertain,onset_only_low,unique_min_onset_no_later_low,negative_intensity
+NDJFM,A,Original OR,601,294,29,116,116,205,210,23,55,13,18,7,3,0,0,0,18,20
+NDJFM,A,Modified OR,225,0,27,34,20,182,187,11,35,10,9,2,3,0,0,0,0,20
+NDJFM,B,Original OR,505,232,91,26,26,290,296,26,59,14,18,10,3,0,0,0,9,20
+NDJFM,B,Modified OR,225,15,27,25,20,186,192,11,35,10,9,2,3,0,0,0,0,20
+DJF,A,Original OR,354,109,27,58,56,171,173,15,40,13,10,0,3,0,0,0,7,20
+DJF,A,Modified OR,189,0,26,32,20,152,154,8,32,10,8,0,3,0,0,0,0,20
+DJF,B,Original OR,317,93,41,23,23,198,200,16,41,14,10,0,3,0,0,0,4,20
+DJF,B,Modified OR,189,11,26,23,20,155,157,8,32,10,8,0,3,0,0,0,0,20

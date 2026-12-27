@@ -1,0 +1,9 @@
+period,track_type,total,daily_15,hourly_337,six_hourly_57,pending_time
+1979-2001,Eastward,18,18,18,18,0
+1979-2001,Omission,23,23,23,23,0
+1979-2001,Southward,48,48,48,48,0
+1979-2001,Stationary,60,60,60,60,0
+2002-2020,Eastward,9,9,9,9,0
+2002-2020,Omission,21,21,21,21,0
+2002-2020,Southward,67,67,67,67,0
+2002-2020,Stationary,23,23,23,23,0

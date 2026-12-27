@@ -1,0 +1,60 @@
+Classify the recorded centers first, then divide each count by the number of winters in its period. The two maps contain 149 and 120 highs.|原研究用東亞經向風平方序列的氣候遷移指數辨識轉折。臺北分析沿用分界，不是看過臺北資料再選分期。
+Calculate differences before selecting months. A positive two-day drop and a positive next-day rise have opposite physical directions. Table S3 gives counts including the effects of ties.|先把前兩天最低溫接回來再取十一月，因此十一月一日有完整歷史。保留零與反向變化，才是原定的整體分位數。
+Compare a strict lower-tail count with the order-statistic interpolation in Appendix A1. Changing < to ≤ would admit every tie at once.|低溫判定用嚴格小於，回升護欄卻容許等於 11.5°C。相同門檻用在進入和退出時，邊界不同。
+Keep the same retreat dates when imposing the cold screen. The discarded events are exactly the difference between these nested catalogs.|若同時改起始和退場就無法追溯原因。先固定結束規則再比較，才能確認這 128 場是因始終未進入極端低溫而移除。
+Count each event by onset, even when its coldest date falls in another month. Zero-start winters remain in the 42-year denominator.|冬季年份按十二月標記。二〇一八冬含二〇一九年一、二月，與曆年統計不同。
+Use the complete episode to find its minimum and only the two days bracketing onset to compute intensity. Negative intensity values are retained.|冷度用一個區間的最小值，強度只用兩個時刻。這個差別解釋了為何兩項平均不必同方向移動。
+All three guides refer to event minima. Four episodes lie exactly at 11.5°C and five exceed 17°C. A weak cold endpoint can follow a strong fall.|按降幅觸發的日期和事件最低溫常是不同天。即使觸發日頗暖，也要等到事件完整結束才能決定是否刪除。
+-|第五例在二月二十四日符合觸發也符合舊退場訊號，原 B 規則等隔天才檢查結束。若採 A，事件邊界會不同。
+Compare the union of covered dates with counts of starts. A shared endpoint contributes one exposed day even when it occurs in two event records.|新舊規則涵蓋率由 27.20% 升至 27.62%。這個增量不能直接由事件平均天數乘場數推估，因為邊界可能共用。
+Track the original trigger of each retained event. An absorbed second start no longer contributes its own 48-hour tendency to the mean.|這不是把原本兩場的強度取平均，而是保留較早起日重算事件特徵。合併後最低溫也取完整區間最小值。
+Checking the cold run separately from the event boundaries exposes the distinction between a day of recovery and an exit from extreme cold.|十日到十九日是冷日連續段，九日和二十日為定義納入的起訖日。寒潮十二天不等於連續十二天低於門檻。
+The high’s peak sets both clocks. Temperature samples retain their exact offsets, whereas the onset test uses the local date containing each observation.|峰後窗最後一筆是加四十二小時，非加四十八小時。主合成完整曲線則含正負一百六十八小時。
+Elapsed duration is the last minus the first timestamp. For a complete sequence, divide hours by six and add one to recover the observation count.|往東型平均時長比滯留型多約兩天半。若只在可見期間配對，往東型天生有更多日期可以命中。
+Count a record exactly at +120 h as reaching Day +5. Changing the four provisional labels to their alternative times does not alter this count.|跨越第五天的門檻與有沒有完整涵蓋峰前兩天是兩回事。後者更嚴格，完整網格覆蓋只剩六案。
+Use all 269 highs for denominator consistency. The corresponding 114 unique starts include two March events, so they cannot be divided directly by 179.|如果改問冬季寒潮有多少能配到高壓，應使用 112 除以 179，不能用 111 或 114 當分子。
+Each bar uses exactly the same highs within its group. Compare Figure S39, which allows the unambiguous fixed-window cases back into A and C.|同樣限於二百六十五案，B 法少二十九個命中，C 法少三十六個。差距是日期條件直接造成的。
+-|末兩格是 1993-7 和 1993-8，共同命中的起日對兩筆高壓資料都有貢獻，對冬季寒潮總數只貢獻一次。
+Peak local hours 02, 08, 14 and 20 contribute 55, 76, 79 and 59 highs. Their uneven mix can leave a diurnal ripple in the mean.|不同峰值時次並未等量抽樣。因此每日四個時點仍可能看到週期起伏，不應逐一解釋為高壓造成。
+For each of 10,000 draws, resample whole winters with all their highs. The climatology remains fixed. Compare the unsplit curve with the selected timing groups in Figure S24.|六小時距平使用同月日和同地方時，不是拿大臺北冬季整體平均去減。這能同時降低季節和日夜差異。
+Use the same selected offset to read both interval endpoints for a group. Do not subtract interval limits from two different minima to test a mean contrast.|先讀估計最低點和時間，再看附近的曲線平坦程度。一段接近最低值的平台可能使格點極小時刻對少數個案敏感。
+Average across rows to recover a panel’s composite. Read horizontally to see which cases were already cold before the reference time.|色階是度數，藍色不是已判定寒潮的標記。部分個案較早轉冷、部分稍晚，會削弱直接對齊後的平均深度。
+Onsets define the split before averaging. Each winter draw carries both subgroups together, so the two bands cannot be used as independent samples.|比較兩條曲線時，要把條件選擇與可能的物理差異分開。兩組都可能有低溫，只有一組在指定日期出現新起日。
+Use the original station temperature, including observations a day before the left edge, to construct each 24-hour difference.|圖最左端的日差還用到窗外前一天，不能把窗內第一點當成沒有歷史，更不能用零補上。
+Only the pre-peak-only group excludes every onset on days 0–5. The group labeled by later dates may also contain an earlier start.|提前組在峰值時已經偏冷 3.17°C，另兩組為偏暖 0.09 與 0.50°C。這不能推成所有南下高壓都有同樣提前量。
+Both normals use the same events. Averaging absolute changes over the 228 group-time combinations gives 0.068°C.|若先平均帶正負號的差再取絕對值，會讓正負抵銷，和這裡的平均絕對差不同。
+Use the original group size at every offset. A disappearing center lowers the tracking percentage without deleting a station measurement.|以共同樣本計算比率，讓讀者區分追蹤資料截斷與臺北氣溫缺測。第五天後的氣溫仍是真實觀測。
+All 269 differences include warmings. Dropping values below zero would condition on the sign being studied and inflate the mean.|此圖不是只挑降溫個案。零以下的個案也進入平均與標準差，故能回答一般高壓伴隨的平均變化。
+For each mean, compare the t interval using the event SD with the percentile interval from 10,000 winter draws. Table S8 lists the directional tests.|單尾檢定問平均是否大於零，雙尾區間評估可能的平均值範圍。兩者再加上多重校正，不能一一互換。
+The three planned comparisons share the Southward sample. Appendix A2 gives the Stationary calculation. Table S9 distinguishes the exploratory comparisons.|以未四捨五入值計算差值，例如往南減滯留為 2.4281°C，整冬重抽差值區間約 1.48 至 3.41°C。
+Compare 93/200 matched among cooling highs with 18/69 among other highs. These descriptive fractions condition on cooling rather than group.|前者 46.5%，後者約 26.1%。這和各組是否常降溫是另一個條件機率，不可直接改寫為因果效果。
+For Method B take the minimum separately within each high before averaging. Method C samples two points exactly one day apart.|往南型 B 比 A 大近三度。B 放大快速且短暫的低谷，A 要求冷訊號在兩天平均仍看得見。
+Check the center and both tails separately. The overall maximum anomaly drop of 12.37°C belongs to high 2004-7 and remains in all primary analyses.|二〇〇四冬第七案是全樣本最大值，保留它和將極端值當成必須刪除的錯誤資料會得到不同的推論母群。
+The later window ends just before −24 h. An unchanged post-peak interval isolates the effect of moving the starting reference.|由於同一個案的峰後均值完全共用，兩種降幅相減後峰後項正好抵銷，反映的就是兩段背景之差。
+Across all groups, 200 raw drops and 192 anomaly drops exceed zero. One high has no raw change and counts as a non-cooling high.|兩者總數差八案只表示淨差，若有正轉負也有負轉正，不能推成只有八案換類。
+Use separate numerators over identical group counts. For example, 46 Southward highs meet both outcomes, so adding 101 and 48 would double-count them.|往南型有五十五案只降溫、兩案只配到起日、十二案兩者都沒有，連同交集剛好回到一百一十五。
+For Southward cooling the independence expectation is 115 × 200/269. Dividing by the margin-adjusted standard deviation gives the signed color statistic.|若用原始差值直接上色，大樣本組常會佔優勢。此圖把列欄比例對變異的影響一併納入。
+The Southward versus Eastward cooling comparison has a small expected cell. Fisher’s two-sided p of 0.000371 supports the pooled test.|第一組比較的最小期望數約 4.94，和四乘二總表的最小期望數不同。小格另用精確檢定檢查。
+For each table divide the Pearson sum by 269 and take its square root. Resampling the same winters for both outcomes preserves their joint pattern.|原始冷卻卡方的機率約為百萬分之零點五七，校正後約百萬分之一點一五，數量級不改變結論。
+The corresponding totals are 111/269, 81/265 and 74/269. The track-defined exposure is both group dependent and shorter on average.|例如往南型從四十八次降到二十五次，這二十三個差額正好對應只有峰前起日的高壓。
+The fitted ratios use the empirical rates, not the odds. At high baseline rates an odds ratio would be substantially different.|相同兩組也可用百分點比較，適合傳達每百次高壓的額外降溫次數。比值適合看相對變化。
+Holding the point estimate fixed isolates differences in uncertainty. Each estimate uses the same eligible highs, including all 27 Eastward cases.|一般區間採常態近似，Wilson 不需要讓範圍超過百分之百。區塊抽樣則另外改變獨立單位。
+The Stationary cooling cells contribute 3.51 and 10.16 units. The absence of cooling accounts for the larger part of that row’s lack of fit.|滯留型未降溫實際三十六案，預期只有二十一點二九案。殘差相反不代表卡方貢獻一樣大。
+The early and late records contain 149 and 120 highs. Group counts sum to these totals even though individual tracks change in different directions.|前期滯留型六十案，後期只剩二十三案。若把兩期總數直接相比，會混入冬季數不同的影響。
+Use the independent daily catalog for panel (c). The 112 matched DJF starts constitute only part of the 179-start series.|第一格與第二格的差代表沒有降溫的往南型，第三格不能與前兩者相減解讀成沒有高壓的寒潮。
+The four mean differences in events per winter are +1.44, +1.18, +0.72 and −1.73. Table S13 retains the individual difference limits.|前期和後期的抽樣精度不同。期間差檢定用兩期各自的變異數，並保留非整數自由度。
+The slope interval is [−0.6524, 0.1780] starts per high. Its two-sided test and the Pearson test evaluate the same null in this single-predictor fit.|斜率解讀為往南型多一案時平均擬合場數的差，並非實際刪增一個系統就會少掉固定場數。
+The seasonal series uses all 3,791 DJF daily minima. Even the winter without a qualifying onset contributes a valid temperature record.|季內極端日以每日門檻判斷，即使前一個月已經起始，也會把落在當季的低溫日算入。
+Conditional proportions pool highs within each period. Winter counts and within-period probabilities therefore answer different questions.|後期雖然多十五個伴隨降溫的往南型，比例卻略低。多出來的降溫次數主要伴隨更多往南型機會。
+The winter-resampled interval for the mean change is [−0.990, 1.368]°C. Both this and the Welch interval cover zero.|原溫降幅也只由 3.16 升至 3.24°C，顯示這裡的結論不完全由距平基準造成。
+A model with a period indicator instead of year estimates a slope of −0.0028 (p = 0.9899). This check removes a level shift rather than a linear trend.|控制時序和控制二〇〇二年分段不是同一模型，兩者都顯示移除較慢背景後的線性共變很小。
+The Shapiro–Wilk p is 0.6753 and the RESET p is 0.3035. These diagnostics have limited sensitivity in a 42-winter sample.|殘差常態性與函數形式都未顯示強烈違反，仍要另外看時間相依，不能用常態檢查取代自相關診斷。
+Each cell uses the same 42 winter rows. A low day is a daily minimum strictly below 11.5°C, regardless of the date on which its episode began.|四組次數受到全年高壓總數制約。兩組負相關可來自組成替代，不必然表示兩種環流互相排斥。
+Deleting one winter changes both the centered sums and the estimate of residual variation. The dashed reference includes that winter.|逐冬移除是影響度評估，不能照最有利的年份刪除後改報主分析。
+Within each period use the same winter indices for all offsets. Direct uncertainty for late minus early appears in Figure S57.|兩期分開重抽但各自保留整冬，讓同一冬季的所有相對時點一起出現，並維持早晚期冬數不同。
+The background mean difference has an individual Welch interval of [−0.62, 1.41]°C. Table S17 gives the corresponding post-peak and anomaly contrasts.|背景距平前期約正 0.27、後期正 0.72°C，與實際溫度的改變量不同，原因見月份分解。
+The two periods each contain 24 matched Southward highs. The intervals in the plot are winter-based. The difference interval below instead uses score limits.|不能把圖上的兩個分組區間端點直接相減當成差值區間。區塊法與分數區間回答的統計近似也不同。
+Compute the difference inside each paired period resample before taking percentiles. This avoids treating separate confidence limits as observations.|一百零二小時原溫差的下界仍高於零，但這不是預先指定的主要時段。可保留為後續研究線索。
+The matched-minus-unmatched result also has a winter interval of [−1.55, 0.19]°C. It agrees with the individual Welch interval on the sign uncertainty.|背景原溫的方向符合較冷較容易配到的假設，兩種區間仍允許零和小幅相反方向。
+Removing one occupied winter at a time gives adjusted temperature odds ratios from 0.905 to 0.942. This range measures influence, not sampling uncertainty.|逐冬移除所得點估計都低於一，卻不能據此忽略完整模型區間包含一。兩者處理的是不同問題。
+Subtract the same-hour normal from each observed background before averaging. Calendar composition enters through the normal evaluated at those exact observations.|後期世界時十二月的二十五案換成臺北日期後有二十四案。這是時間座標的改變，未調整原研究冬季歸屬。

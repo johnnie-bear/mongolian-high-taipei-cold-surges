@@ -1,0 +1,4 @@
+station_id,source_file,date,hour_label,original,reason
+466920,466920-1979-07.csv,1979-07-01,,--,missing_or_invalid
+466920,466920-1979-08.csv,1979-08-01,,--,missing_or_invalid
+466920,466920-1979-09.csv,1979-09-01,,--,missing_or_invalid

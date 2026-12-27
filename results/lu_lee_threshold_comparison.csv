@@ -1,0 +1,4 @@
+variable,percentile,original_period,original_winters,original_c,study_period,study_winters,study_c,difference_c
+Tmin,PR10,1951-2007,56,10.4,1979-2021,42,11.5,1.1
+D48,PR90,1951-2007,56,3.7,1979-2021,42,3.6,-0.1
+R24,PR90,1951-2007,56,2.3,1979-2021,42,2.2,-0.1

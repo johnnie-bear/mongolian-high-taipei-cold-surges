@@ -1,0 +1,224 @@
+#S1. Research background and objectives
+Chang and Ko (2026) found that Southward Mongolian Highs increased from 2.09 to 3.53 per winter. Did that increase coincide with more frequent cooling and more cold surges in Taipei? A pressure center moving toward lower latitudes can favor equatorward flow in the East Asian winter monsoon. The temperature at a particular station also depends on the air it receives and on conditions before arrival.
+The distinction matters because a short outbreak can occur during a warm winter, as Lee and Lu (2016) illustrate. Lu and Lee (2009) also show why a Taipei record alone cannot establish the geographic reach of extreme cold. We therefore ask a local question and retain the original circulation study’s dates and classifications.
+>Four questions at two scales
+1. How do the timing, depth and persistence of the Taipei temperature response vary across the four analytical groups?
+2. Do two equally long sampling periods reveal differences in mean cooling, especially between Southward and previously omitted tracks?
+3. Does track group distinguish highs accompanied by cooling from those with a new cold surge onset in the same way?
+4. Did independent winter onsets become more frequent from 2002 onward, and do their annual counts covary with Southward frequency?
+The first three questions use a high as the observational unit. The last uses a winter, including winters without an onset. Throughout, winter year denotes the December year. Early means 1979/80–2001/02 and late means 2002/03–2020/21. The split comes from the earlier study’s circulation analysis, not a search over Taipei temperatures.
+>Reading the evidence
+A negative anomaly describes a cold state. A positive before-minus-after difference describes cooling. A new onset additionally requires an eligible start date and an episode reaching the low-temperature threshold. These quantities need not move together.
+#S2. Data and preprocessing
+>High catalog
+The ERA5-based catalog of Chang and Ko (2026) locates Day 0 at an eligible local maximum of regional mean 1000 hPa geopotential height over 25–55°N, 105–120°E. Selection also required a 4–14 day filtered departure exceeding one standard deviation and an unfiltered value above the winter mean. We used the recorded six-hour indices. The index starts at 00 UTC on 1 October. File identifiers and the event index take precedence over 211 obsolete date headers. No case was discarded for that reason.
+Southward centers passed south of 40°N and ended east of 110°E. Eastward tracks continued east past Korea. Stationary centers remained mainly north of 40°N. Omission retains southbound cases ending west of 110°E as a comparison group. This label does not propose a fourth circulation regime.
+>Two station products
+Central Weather Administration CODiS supplied 516 monthly files per product from January 1979 through December 2021. Taipei 466920 covers the record except February 1992 through August 1997, when the temporary Taipei site 466921 supplies 67 months. We retained source identity and made no interpolation, homogenization or substitution from a grid.
+The official minimum is missing on 1 July, 1 August and 1 September 1979. All reference winters are complete. Five dates with an official minimum above the hourly sample minimum fall outside the reference set. A minimum between hourly observations can differ from a sampled minimum. Only the official product defines events.
+>Clock and climatology
+We used fixed UTC+8, assigning report hour 24 to the next midnight. The four UTC slots 00, 06, 12 and 18 correspond to 08, 14, 20 and next-day 02 locally. Fifty-five peaks move to a new calendar day. The seasonal and diurnal reference averages the same local hour over 15 centered days across 42 winters, with 11 leap-year centers for 29 February. Subtracting this reference yields anomalies without removing trends. Tables S1–S2 give coverage and counts.
+#S3. Cold surge identification
+>Trigger, episode and qualification
+Lu and Lee (2009, pp. 3–5) use OR in the Chinese text although the English abstract says AND. Their 9 February 1958 minimum of 10°C passed the historical 10.4°C low criterion with only a 1.2°C drop, below 3.7°C. The reported onset on 8 February supports OR. That example cannot determine whether retreat may occur on the trigger date.
+Using official daily minimum T in °C, we calculated differences on the continuous calendar before selecting November–March for the fixed percentiles. Both periods use the same thresholds (Table S3).
+= D48(t) = T(t − 2) − T(t)      R24(t) = T(t) − T(t − 1)
+The first eligible day g with T < 11.5°C or D48 ≥ 3.6°C triggers an event starting on s = g − 1. We record low alone, rapid drop alone or both. Original Rule B seeks the first day after g with R24 ≥ 2.2°C or T > 13°C. Rule A allows retreat on g itself. Modified OR requires a minimum below 11.5°C somewhere in the episode. The final modified Rule B uses the first day e after g satisfying
+= T(e) > 13.0   or   [R24(e) ≥ 2.2   and   T(e) ≥ 11.5].
+We keep the original dates through retreat. Active events do not restart. Retreat has priority on a conflicting day. A trigger the next day can share a boundary with the preceding event. No gap rule applies. We count the union for days of exposure. Duration is e − s + 1, coldness the minimum over the full span and intensity T(s − 1) − T(s + 1). The earliest tied minimum sets its date.
+>From a broad catalog to the final record
+Rule A gives 354 broad and 189 screened DJF starts. Under B, screening reduces 317 to 189. Revising retreat gives 179, including 12 events sharing a previous retained boundary. Figures S4–S8 document prior rules only. The final series has 215 November–March starts and 179 DJF starts (Table S4). Independent here identifies distinct episodes, without assuming probabilistic independence.
+#S4. Mongolian High and cold surge matching
+>From clock time to calendar days
+For a peak on Taipei date H and an onset on date s, the matching lag is s − H in calendar days. The primary window gives all highs eight opportunities for a new onset. Two pre-peak days accommodate a fall already underway and the one-day backdating of onset. The later endpoint allows a delayed response. Neither choice determines an air parcel’s travel time.
+= A = [H − 2, H + 5]     B = A ∩ [first track date, last track date]     C = [H, H + 5]
+The intervals include both dates. B excludes four uncertain endpoints. C includes the whole peak date even if the onset occurred before the peak hour. The track record contains 4,540 points without internal index gaps. Only six highs cover every six-hour point from −48 to +120 h. Nine reliable tracks cover all eight local dates because partial days count. None spans the full ±168 h. Tables S5–S6 keep these definitions separate.
+>Matching in both directions
+We searched 221 episodes in the extended daily record to keep windows crossing season boundaries intact. A valid high counts once when at least one onset occurs. For pair counts, each eligible high and onset combination counts separately. The reverse count retains each distinct onset only once. A cold episode already underway does not qualify without a new onset.
+Of 269 highs, 111 matched and 158 did not. The 122 pairs include 119 with 112 distinct DJF starts and three with two March starts. No November start matched. Of the 179 DJF starts, 67 fall outside every primary window. Thus even perfect classification of the matched highs would leave a substantial part of the independent winter record unexplained.
+Of the 122 pairs, 84 start within recorded track dates, five before the first and 33 after the last. Nine highs with a start outside the tracked interval also have one inside it. A date match records proximity only. Neither the end of a track nor its extension establishes the duration of the responsible circulation.
+#S5. Temperature composite analysis
+>Alignment and estimand
+For high i at elapsed time h we subtract the climatology C for that observation’s local month, day and hour. We then average within group g. Each high contributes once per offset, including both endpoints of the 57-point series. A 24-hour change compares like local hours. In this section a negative change indicates cooling.
+= A(i,h) = T(i,h) − C(i,h)     Mean anomaly = Σ A(i,h) / n     Change = T(i,h) − T(i,h − 24)
+We distinguish the minimum of this curve from the mean of minima computed separately for each high. The former measures synchronized cold, the latter the average of individual extremes. Averaging first allows cases at different phases to cancel. The timing of the minimum depends on the six-hour grid. A trough is a description of these observations, not a confidence estimate of frontal arrival.
+>What the bands cover
+We sampled 42 complete winters with replacement 10,000 times. Each draw retains all highs in the selected winters, their entire trajectories and group identities. Each curve is weighted by cases, not by giving sparse winters the same weight as prolific winters. At each offset we report the 2.5th and 97.5th percentiles of valid means. These are pointwise limits with a fixed climatology.
+The 15,333 aligned records contain 12,285 unique timestamps. Of those, 2,811 appear twice, 111 three times and five four times. Retaining all contributions answers the event-centered question. Treating the rows as independent station observations would overstate the information available.
+>Interpretation of lead time
+The strongest Southward fall spans the peak, but the average station anomaly bottoms out 18 hours after that interval ends. A cold state and its rate of change are therefore separate outcomes. Figure S24 divides the same observations by onset timing. Because the division uses the temperature series itself, the full composite in Figure S19 provides the more direct evidence of a pre-peak descent.
+#S6. Statistical analysis of cooling magnitude
+>Paired temperatures within each high
+Let X represent the observed series or its local-hour anomaly. The background B contains −120 to −78 h in six-hour steps, and P contains 0 to +42 h. Each 48-hour block samples all four local observation hours twice. We subtract the paired means before comparing groups, retaining negative and zero values.
+= D(A) = mean X(B) − mean X(P)      D(B) = mean X(B) − min X[−48, +120]
+= D(C) = X(−12) − X(+12)
+A estimates a sustained difference between predefined intervals. B targets the largest excursion below background across 29 candidate times. C is an exploratory one-day comparison centered on the peak. These letters are local to cooling and independent of the labels for matching. Only the sign of the observed A difference defines cooling occurrence. The principal continuous outcome is anomaly D(A).
+>Contrasts and uncertainty
+For each group we tested a positive mean against a nonpositive null. Four one-sided tests form one Holm family. We separately tested equality against unequal means for the three primary Southward contrasts using Welch tests. Intervals are individual two-sided 95% limits. Hedges’ g expresses the difference in pooled standard deviations. Tables S7–S9 separate location, evidence against zero and comparisons between groups.
+The winter bootstrap intervals for Southward minus Eastward and Stationary are [1.13, 4.10] and [1.48, 3.41]°C. Both exclude zero, consistent with the Welch comparisons. In contrast, the interval for the Omission comparison spans zero. The equality test did not define an equivalence margin.
+>Reuse of temperatures
+Only 52 highs share one or more observations in the two fixed windows, compared with 228 in the full trajectory. The 4,304 fixed-window values cover 4,161 distinct times. Restricting to the two blocks reduces reuse without removing within-winter dependence. All 269 highs remain in the analysis.
+#S7. Association between track types and event occurrence
+>Separate questions, shared observations
+The first indicator records a positive raw drop. The second records at least one onset on days −2 to +5. Both have 269 valid highs. Of the 69 without a positive drop, 68 warmed and one had exactly equal means. Eighteen of those 69 nevertheless matched a new onset. Conversely, 107 of the 200 cooling highs had no onset in their windows.
+For each outcome a four-by-two table compares observed counts with those expected under independence. The rows are disjoint analytical groups. The null holds if each row has the same occurrence probability. The two Pearson tests share a Holm family at 0.05. Tables S10–S12 report the margins, absolute contrasts and probability ratios. Appendix A distinguishes the association test from comparisons of individual proportions.
+>What changes after allowing for winter clustering?
+The nominal cooling test gives χ² = 31.8120 with 3 df, Holm p = 1.1466 × 10⁻⁶ and V = 0.3439. The onset test gives χ² = 0.4875 with 3 df, Holm p = 0.9216 and V = 0.0426. The minimum expected counts are 6.93 and 11.14. Adequate expected counts do not address repeated weather within a winter.
+A logistic model with track indicators and a winter-cluster covariance tests all three contrasts jointly. Cooling gives F(3, 41) = 8.1605, adjusted p = 0.000448. Onset gives F(3, 41) = 0.2213, adjusted p = 0.8811. The agreement supports the main distinction without guaranteeing robustness to every form of interannual persistence.
+>Scope of inference
+For the high-level outcome a match says nothing about how many days remained cold, whether another high shared the start or how cold the event became. Binary classification discards those distinctions. The difference of 0.3013 between V estimates is exploratory. We do not use the two significance decisions as a test of that difference.
+#S8. Interdecadal changes and interannual relationships
+>Separate period and annual questions
+We compare 23 early and 19 late winter means with two-sided Welch tests and a four-outcome Holm family. Southward counts, Southward cooling counts, all cooling highs and independent surge starts are the primary outcomes. All use counts per winter. Period-specific probabilities instead pool highs within a period, so winters contribute in proportion to their numbers of eligible highs.
+For each winter let X count Southward highs and Y independent DJF onsets. The primary annual test uses Pearson correlation and the simple regression of Y on X. The two tests of a zero linear relationship coincide under ordinary independent-error assumptions. Removing separate linear time trends gives a partial correlation with 39 df. Adding a period indicator instead gives a slope of −0.0028 starts per high. These adjustments remove different sources of variation.
+>Checks on the annual fit
+Lag-one correlations are 0.0774 for X and 0.2528 for Y. Residual dependence can affect ordinary standard errors. Bartlett HAC estimates at lags one and two give slope standard errors 0.1865 and 0.1947, with p = 0.2109 and 0.2304. The annual association remains uncertain. Period comparisons retain the same three primary rejections at both lags.
+A Poisson model accommodates integer counts with equal winter exposure. The estimated rate ratio per extra Southward high is 0.9440 [0.8595, 1.0368], p = 0.2283. Pearson dispersion is 1.109 and the robust p is 0.1990. Rank correlation gives −0.1268 with approximate p = 0.4236. Neither check establishes a monotone relationship.
+>Scale matters
+Differences in period averages can coexist with considerable overlap in yearly outcomes. Climate summaries based on counts use all 42 winters, including the zero-onset winter. Mean properties of individual surges are undefined in such a winter. We do not assign a zero temperature or duration to an event that never occurred. See Tables S13–S16.
+#S9. Background temperature and cold surge occurrence
+>Candidate explanation
+Restricting attention to 115 Southward highs holds the group label constant. If starting temperatures rise while cooling remains similar, fewer events might reach 11.5°C. A test of that explanation requires more than showing an upward shift in one sample mean. We compare the two temperature windows, their anomalies, the occurrence of a new start and the within-sample association with background.
+The 48 early and 67 late highs are unevenly distributed across 41 occupied winters. We resampled 23 and 19 complete winters separately, retaining the empty Southward winter in the sampling frame. A draw weights each selected high equally. The four mean-temperature comparisons form one Holm family and the five drop and minimum comparisons another. Table S17 reports individual intervals.
+>Observed and climatological components
+The average background changed by +0.398°C. The calendar and local-hour normal changed by −0.059°C and the departure from it by +0.456°C. Using full precision the terms add exactly. The normal captures differences in which dates and hours were sampled. The remainder includes weather selection and any changes in the observing environment. It is not a direct estimate of thermodynamic forcing.
+The mean event-window minimum of official daily minima rose from 10.95 to 11.46°C. Mean days below 11.5°C per matching window declined from 1.792 to 1.119. The latter difference has a winter interval [−1.338, 0.044] days. Shared dates can enter several high windows.
+>Model interpretation
+A logistic model relates the match indicator to observed background and a late-period indicator. Its common temperature slope compares odds within period. An unadjusted model and an anomaly model provide context (Table S18). We avoided including a cooling difference containing the same background as a second predictor. The temperature odds ratios all have intervals including one. Differences between this selected group and the complete winter series remain important when interpreting the result.
+#S10. Integrated discussion
+>10.1  Why Southward cooling is pronounced
+The strongest Southward fall begins before and ends after the regional height peak. The station anomaly continues downward for another 18 hours. A peak upstream and a minimum downstream measure different parts of an evolving weather system. A surge of continental air along the eastern flank of an advancing high could reach Taiwan while the area-mean height is still rising. The coldest conditions could then follow after several hours of sustained transport.
+This interpretation fits the time ordering without making the peak a forecast origin. Day 0 was selected retrospectively from a local maximum. In addition, the 23 early-only cases were selected using a backdated cold event. A physical lead would be more convincing if independent wind and temperature-gradient observations showed equatorward advection before the station minimum. Those fields were not tested here.
+>10.2  What the omitted tracks add
+The earlier geographic classification separated systems according to where the center moved. The station comparison asks where the air on the system’s periphery went. A center west of 110°E could still have a broad eastern flank, or its track could coincide with a separate cold intrusion. A composite nearly as cold as the Southward one makes it risky to exclude these cases when the outcome is local temperature.
+The two groups differ by 0.47°C in mean anomaly drop. The interval extends from −0.66 to +1.59°C. It permits differences large enough to matter for a station near an extreme threshold. Keeping Omission visible preserves information about sensitivity to the geographic boundary without relabeling it as an independent dynamical regime or combining it with Southward.
+>10.3  From cooling to an extreme event
+Three decisions intervene between a falling temperature and a counted onset. A broad cooling test asks only whether the later mean is lower. The event definition requires at least one sufficiently cold minimum. Matching then requires a new start on eligible dates. These decisions use different measurements and different clocks.
+~
+Consider two highs with similar positive anomaly drops. One begins warm and leaves the minimum above the threshold. The other arrives during an existing cold spell. The latter may prolong cold exposure without generating a new start. Indeed, 31 Southward backgrounds include earlier cold-event dates. Persistence can therefore change the time spent cold without a corresponding change in starts.
+The 107 cooling highs without a match and the 18 matched highs without cooling illustrate both directions of disagreement. Reducing a continuous trajectory to a binary outcome also removes information about magnitude, duration and phase. Unequal group sizes and shared dates further limit power to distinguish modest differences in onset probability.
+>10.4  Interpreting the change from 2002
+The expected count of cooling highs in a period depends on both the rate of each group and its conditional cooling fraction. For Southward, the count per winter increased even though the fraction fell slightly. The product of 48/23 and 43/48 gives 1.87 per winter. The corresponding late product, 67/19 times 58/67, gives 3.05. More opportunities account for the rise without requiring more intense cooling.
+Other cooling highs declined from 2.57 to 2.11 per winter. This offset helps reconcile the strong Southward increase with the uncertain change in all cooling highs. The same arithmetic describes matched highs but cannot reconstruct independent onsets. Eight starts belong to two highs, some highs contain two starts, and 67 DJF starts have no matched high.
+A warmer background is one possible explanation for fewer threshold crossings. Yet the observed starting difference is small compared with the between-event spread. The late-minus-early difference in mean background is compatible with both warming and cooling. Period adjustment also leaves the logistic slope uncertain. An explanation confined to Southward highs cannot by itself account for the full seasonal decline.
+>10.5  Contrasts over time and covariation within time
+A pooled covariance contains a term from the separation of the two period means and a term from deviations inside each period. Opposite mean shifts contribute a negative term even when deviations within each period show little correspondence. The nearly zero period-adjusted slope helps explain the weak pooled relationship. It does not imply that individual outbreaks have no connection to the circulation.
+~
+>10.6  What the sensitivity analyses establish
+Changing from a 15-day to a 31-day normal leaves the four minimum times intact. Moving the background closer increases the estimated drops, while selecting a minimum rather than a mean increases them further. The sign and size of individual differences can depend on the design even when the overall ordering is recognizable. Fixed means give a more interpretable primary comparison because no event receives a specially chosen cold endpoint.
+Holm correction reduces the chance of reporting a chance difference from a planned family. It cannot correct for event overlap. Resampling whole winters and fitting cluster-adjusted models address a different problem, the dependence among highs from the same season. Their agreement with the nominal tests for cooling is informative precisely because the assumptions differ. Neither removes bias from a changing station environment.
+Restricting the matching period changes the number of positives materially without producing clear track dependence for onset. This consistency supports a cautious negative finding, while the contrast intervals still allow meaningful differences. At the yearly scale, detrending, deleting individual winters, accounting for lag dependence and using a count model all leave the simple annual association uncertain. These checks reuse the same observations and do not multiply the number of independent studies.
+>10.7  Extension of the earlier track study
+Chang and Ko documented a redistribution of high tracks and examined its circulation context. The present analysis adds two station endpoints. The continuous endpoint reveals a time-dependent cooling signal even in previously omitted tracks. The event endpoint quantifies how much of that signal results in an eligible start of extreme cold. The gap between them would be invisible in a path catalog alone.
+The key unresolved question concerns the transition from transport to local exposure. A future analysis could separate starting air temperature, cross-strait modification and the duration of the low-level northerly flow. It would need an exposure measure independent of the station rule and an evaluation period separate from the period used for selecting thresholds. The evidence here justifies asking that question without choosing a causal mechanism.
+#S11. Limitations and future research
+>Spatial scope and measurement
+One Taipei series cannot describe all of Taiwan, especially elevated and sheltered sites. The temporary relocation from February 1992 to August 1997 occurs entirely in the early period. A site offset could change fixed-threshold counts and period means. Within-event differences cancel a stable additive offset more readily than absolute minima, but changes in diurnal range or exposure would not cancel. No homogenization was applied.
+>Event definition and persistence
+Fixed percentiles allow comparison against one reference but do not follow an evolving climate. The screening and retreat safeguards favor cold, potentially longer episodes. The revised rule resolves nine prior splits and also joins two December 1980 episodes across a brief interruption. This additional joining explains why the count changes by ten. Findings refer to the operational series, not a universal event taxonomy.
+>Timing and attribution
+Backdating, a daily clock and uncertain tracking endpoints affect matching. A later start may reflect residual cold or a different circulation. The conditional sample contains both shared starts and repeated temperatures. Cluster methods preserve within-winter structure but do not isolate the contribution of a particular high. Labels describe coincident conditions rather than causes.
+>Precision and dependence
+Only 27 highs moved eastward and only nine of these occurred late. Sparse cells weaken normal approximations. The 42 winter counts contain modest serial dependence. Lag corrections and influence diagnostics help assess sensitivity but cannot rule out longer memory. The period boundary was inherited from a circulation analysis of the same years. Uncertainty is conditional on that choice.
+>Priorities for future work
+First, compare the station record against independently homogenized records to bound the relocation effect. Next, test whether the eastern flank of west-ending highs carries comparable cold advection using low-level winds and temperature gradients. Finally, evaluate spatial coverage using additional stations and assess winter monsoon structure, Siberian High intensity and larger circulation variability in independent data. Such work could separate dynamic transport from thermodynamic starting conditions. These are proposals, not results of this analysis.
+#S12. Conclusions
+>1. The station response begins before the regional peak
+The Southward composite reaches −3.48°C at +30 h. The previously omitted group reaches −3.07°C at +36 h, compared with −1.60°C at +6 h for Eastward and −1.89°C at +42 h for Stationary. Southward cooling over 24 hours is strongest in the interval ending at +12 h. The timing of the fastest fall differs from that of the lowest anomaly.
+>2. Mean cooling varies across paths
+Southward anomaly drops exceed Eastward and Stationary drops by 2.57 and 2.43°C after Holm correction. The 0.47°C contrast with Omission is inconclusive (adjusted p = 0.4123). Both Southward and Omission show substantial cooling.
+>3. Cooling and new cold surges have different associations
+Of 115 Southward highs, 101 accompany cooling and 48 match a start. Group and cooling are associated (V = 0.3439, adjusted p < 0.001). Evidence for an association with onset is weak (V = 0.0426, adjusted p = 0.9216). A matched high and an independent onset are different counting units.
+>4. More Southward highs coincided with fewer independent onsets
+Mean Southward frequency rose 68.97% and Southward cooling frequency rose 63.28%. The 16.31% increase in all cooling highs did not reach significance. Independent DJF starts declined 34.26%, from 5.04 to 3.32 per winter. All but the all-track cooling contrast reached the corrected 5% threshold.
+Across 42 winters the linear relationship was weak (r = −0.1796, p = 0.2552). The background-temperature odds ratio of 0.9218 per degree also remains uncertain. Thus the increase in Southward highs coincided with more cooling highs in that group, but Taipei did not experience more independent cold surges. Track frequency alone explains little of their annual variation.
+#References
+Chang, C.-Y., and K.-C. Ko (2026). Interdecadal Change in the Movement Tracks Patterns of the Winter Mongolian High. Atmospheric Sciences, 54. https://doi.org/10.53106/025400022026115401002
+The track map reproduces Figure 7 on p. 131. The time origin and group definitions follow Sections 2.2–2.3 and Table 2. The analysis uses the authors’ ERA5-based event catalog.
+Lu, M.-M., and S.-Y. Lee (2009). Cold Surges in Taiwan – A Critique of Using Taipei Station Temperature Only to Define the Events. Atmospheric Sciences, 37(1), 1–10. https://mopl.as.ntu.edu.tw/web/ASJ/37/37-1-1.pdf
+The event interpretation follows the Chinese text and historical example on pp. 3–5. The cold qualification and revised retreat are modifications made for the present study.
+Lee, S.-Y., and M.-M. Lu (2016). Analysis of large-scale climate characteristics of the January 2016 cold surge [translated title]. Weather Analysis and Forecasting Conference, Central Weather Bureau, Taiwan, A3-2. https://conf.cwa.gov.tw/media/cwa_past_conferences/105/fulltext_main.htm
+Central Weather Administration, Taiwan. CODiS station observations, January 1979–December 2021. Taipei 466920 and temporary Taipei station 466921. Official daily minimum temperature and hourly air temperature. https://codis.cwa.gov.tw/StationData
+>Statistical background
+Statistics with Meteorological Applications. Course lectures on sample moments, estimation, hypothesis testing and linear regression. Appendix A labels additional procedures separately. All quantities in the figures and tables refer to the present station analysis unless attributed to an earlier study.
+#Appendix A. Statistical methods and derivations
+>A1. Course foundations and percentile convention
+Let x be the anomaly drop for one high and n the number of highs in a group. The sample variance uses n − 1 because estimation of the mean removes one degree of freedom. The standard deviation s measures variation among highs. Under independent sampling the standard error estimates variation of the mean across samples.
+= Mean m = Σ x(i) / n       s² = Σ (x(i) − m)² / (n − 1)       SE = s / √n
+For 115 Southward highs, m = 3.08949°C and s = 3.24887°C. The variance is 10.5552°C² and SE = 0.30296°C. A two-sided 95% interval uses m ± t(0.975,114) SE, giving [2.4893, 3.6896]°C. This describes uncertainty in a population mean under the model, not the spread of future events.
+For a one-sided test of a nonpositive mean against a positive mean, evaluate the null at zero. The reference t distribution is exact under independent normal sampling and approximate for large samples with finite variance.
+= t = (m − 0) / SE = 3.08949 / 0.30296 = 10.1977       df = 114
+The upper-tail p is 4.79 × 10⁻¹⁸. Multiplying the smallest p by four gives 1.92 × 10⁻¹⁷ after Holm correction. The small sample for Eastward warrants checking the distribution and winter-based intervals before interpreting the nominal test.
+>Implementation of the empirical percentiles
+For sorted daily values x(1) through x(n), take the one-based index k + u = 1 + (n − 1)p, where k is its floor and 0 ≤ u < 1. Interpolate between adjacent order statistics.
+= Q(p) = (1 − u)x(k) + u x(k + 1)
+For n = 6,353, P10 lies at rank 636.2, P20 at 1271.4 and P90 at 5717.8. Ties at the low threshold leave 618 strictly lower days. Computing differences before seasonal selection preserves the two days needed at the November boundary.
+~
+>A2. Unequal-variance comparison and effect size
+The course two-sample framework compares means. We use Welch’s unequal-variance form for two groups whose sizes and variances may differ. Consider Southward versus Stationary. The null specifies equal population mean drops. The two-sided alternative permits either sign. Let v1 and v2 denote the variance contributions s²/n.
+= v1 = 3.24887² / 115 = 0.09178       v2 = 3.07908² / 83 = 0.11423
+= Δ = 3.08949 − 0.66135 = 2.42814°C       SE = √(v1 + v2) = 0.45388°C
+= t = Δ / SE = 5.34971
+The Satterthwaite approximation uses the separate contributions to the uncertainty rather than a pooled residual variance. We keep the fractional degrees of freedom when evaluating the reference distribution.
+= df = (v1 + v2)² / [v1² / 114 + v2² / 82] = 182.1354
+The two-sided tail area is 2.6221 × 10⁻⁷. This is the smallest of the three primary comparisons, so the Holm value is 7.8662 × 10⁻⁷. With critical value 1.97307, the individual interval is 2.42814 ± 1.97307 × 0.45388 = [1.5326, 3.3237]°C. The result remains positive when resampling entire winters.
+>Supplementary standardization
+Hedges’ g describes the contrast on a common scale. Let f = n1 + n2 − 2 = 196. The pooled SD is for standardization only. Welch inference retains the separate variance estimates.
+= s(pooled) = √[(114s1² + 82s2²) / 196] = 3.17894°C
+= J(f) = Γ(f/2) / [√(f/2) Γ((f − 1)/2)]       g = J(f) Δ / s(pooled)
+Here J = 0.99617 and g = 0.7609. The pooled scale depends on group composition when variances differ. The effect in °C is more directly interpretable for threshold crossing. Dependence among highs motivates the winter resampling check.
+~
+>A3. Supplementary tests of independence
+For each outcome, the null states that all four groups share one probability. The alternative allows at least one to differ. For observed cell O, row total R, column total C and sample size N, the expected count E under independence is RC/N. Each row has two outcomes. The residual adjustment accounts for the estimated margins.
+= χ² = Σ (O − E)² / E      Residual = (O − E) / √[E(1 − R/N)(1 − C/N)]
+Each table has (4 − 1)(2 − 1) = 3 df. The individual 5% upper critical value is 7.8147. We report family decisions using Holm-adjusted p. Independent trials and adequate expected counts underlie the Pearson approximation.
+>Cooling occurrence
+Event counts in group order are 101, 15, 47 and 37. The complementary counts are 14, 12, 36 and 7. Column totals are 200 and 69. Southward expectations are 115 × 200/269 = 85.5019 and 115 × 69/269 = 29.4981. Its two contributions are 2.8092 and 8.1426. Summing both cells per row using unrounded expectations gives
+= χ² = 10.9518 + 5.0006 + 13.6702 + 2.1894 ≈ 31.8120
+The upper-tail p = 5.7332 × 10⁻⁷ becomes 1.1466 × 10⁻⁶. For a four-by-two table the smaller dimension minus one equals one, so V = √(χ²/N) = 0.3439.
+>Cold surge onset
+Observed positives are 48, 10, 36 and 17. Negatives are 67, 17, 47 and 27. Column totals are 111 and 158. The Southward expectations are 47.4535 and 67.5465. Its two contributions are 0.00629 and 0.00442.
+= χ² = 0.01071 + 0.19904 + 0.15240 + 0.12534 ≈ 0.48749
+The upper-tail and Holm p both equal 0.9216, and V = √(0.48749/269) = 0.0426. The data do not establish unequal probabilities. They do not establish equivalence either. Table S10 retains all expected counts.
+~
+>A4. Supplementary methods for proportions
+The conditional estimate for group G is the number of positive highs in G divided by its eligible count. For Southward cooling, p = 101/115 = 0.87826. For a Wilson 95% score interval let q = 1 − p and z = 1.95996. The center and half-width are
+= c = (p + z²/2n) / (1 + z²/n)      w = z √(pq/n + z²/4n²) / (1 + z²/n)
+The interval c ± w is [0.8060, 0.9261]. Inverting the binomial score test respects the probability limits. Independence is still an assumption. The corresponding winter interval is [0.8080, 0.9406].
+>Two-proportion example
+Under equal probabilities use a pooled estimate for testing, but separate Wilson limits for effect intervals. Compare 101/115 Southward with 15/27 Eastward highs. The pooled p is 116/142 = 0.81690.
+= SE(0) = √[p(1 − p)(1/115 + 1/27)] = 0.08271
+= z = (0.87826 − 0.55556) / 0.08271 = 3.9018
+The two-sided p is 0.0000955 and Holm p is 0.000191. The smaller expected non-event cell is 4.94. Fisher’s exact sensitivity p = 0.000371 supports the direction despite limited normal approximation. Neither procedure corrects for repeated weather.
+For difference d = p1 − p2 and separate Wilson endpoints L and U, the Newcombe lower limit subtracts the root sum of squared downward and upward distances. The upper limit reverses the distances.
+= d − √[(p1 − L1)² + (U2 − p2)²]     d + √[(U1 − p1)² + (p2 − L2)²]
+The difference is 32.27 percentage points [13.93, 51.13]. For positive counts a and b among n1 and n2 trials, the relative risk is the ratio of proportions.
+= RR = p1 / p2      SE(log RR) = √(1/a − 1/n1 + 1/b − 1/n2)
+Exponentiating log RR ± 1.96 SE yields 1.58 [1.12, 2.23]. This is a relative frequency, not an intervention effect.
+~
+>A5. Course regression and correlation
+The unit changes to one winter. There are n = 42 pairs of Southward counts X and independent onsets Y. Their sums are 115 and 179, so the means are 2.7381 and 4.2619. Centered sums Sxx, Syy and Sxy are sums of squared or cross-multiplied deviations from these means.
+= Sxx = 110.11905     Syy = 192.11905     Sxy = −26.11905
+= r = Sxy / √(Sxx Syy) = −0.179573
+Under zero linear correlation and independent bivariate normal observations, the two-sided reference uses 40 df. For discrete winter counts this reference is approximate.
+= t = r √[40 / (1 − r²)] = −1.15449       p = 0.2552
+A supplementary Fisher interval uses tanh of atanh(r) ± 1.96/√39, giving [−0.4585, 0.1315]. This interval spans both signs.
+>Ordinary least squares
+Minimizing squared residuals with an intercept gives slope b = Sxy/Sxx = −0.23719 and intercept a = mean Y − b mean X = 4.91135. The fitted number of starts decreases by 0.237 per additional high in this descriptive model.
+= SSE = Syy − b Sxy = 185.92389      SE(b) = √[SSE / (40 Sxx)] = 0.20545
+The slope interval is [−0.6524, 0.1780]. Testing b = 0 gives the same t statistic. Explained variance is 1 − SSE/Syy = r² = 0.0322. Linear conditional means, constant variance and independent residuals support the textbook interval. The diagnostic panels examine these assumptions.
+>Supplementary time adjustment
+Regress X and Y separately on an intercept and year. Correlating the two residual series removes a linear trend from both. With one control, the reference degrees of freedom are 42 − 3 = 39. The partial r = 0.04293 gives t = 0.2683, p = 0.7899. This residual calculation does not remove serial correlation.
+~
+>A6. Supplementary inference under dependence
+Holm adjustment orders m raw probabilities from smallest to largest. For rank i, multiply each probability through i by its remaining family size, take the running maximum and cap at one. This controls familywise error without requiring independent tests.
+= p(adj, i) = min{1, max over j ≤ i of [(m − j + 1)p(j)]}
+For the two Pearson tests, the smaller p doubles and the larger remains 0.9216. For four primary period comparisons, three pass after correction. The interval printed beside a contrast is individual, not simultaneous.
+>Winter block bootstrap
+Let S(y) and n(y) denote a winter’s group sum and count, and m(y) the number of times that winter appears in a draw. The replicate mean is Σm(y)S(y) / Σm(y)n(y). We use 10,000 draws with seed 42, pair outcomes within draws, omit zero denominators and use empirical percentile limits. For period comparisons we draw 23 and 19 winters separately. The Southward cooling change of +0.136°C has winter limits [−0.990, 1.368]°C. Exchangeability between sampled winters remains an approximation.
+>Cluster covariance and logistic regression
+A sandwich covariance uses inverse information on either side of the sum of outer products of winter score totals, with a finite-sample correction. This permits within-winter dependence while treating winters as independent clusters. For three track indicators the joint Wald statistic divided by three gives the cluster F test in S7.
+= log[p/(1 − p)] = a + b T(background) + c I(late)       OR = exp(b)
+With 41 occupied winters, b = −0.08143 and SE = 0.06287. The t reference has 40 df. Exponentiating the slope limits yields [0.8118, 1.0467]. This model assumes a common linear log-odds slope within periods.
+>Count and time-series checks
+Poisson regression uses log E(Y|X) = a + bX, with equidispersion for conventional errors. The fitted b = −0.05763 implies exp(b) = 0.9440. HAC errors instead retain the linear slope and add lagged score covariances with Bartlett weights 1 − k/(L + 1) for lag k through L. For L = 2, SE = 0.1947 and p = 0.2304. Short lag choices cannot rule out longer persistence.

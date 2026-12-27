@@ -1,0 +1,5 @@
+period,cold_surge_occurred,size,sum,mean
+Early,0,24,8,0.3333333333333333
+Early,1,24,9,0.375
+Late,0,43,9,0.20930232558139536
+Late,1,24,5,0.20833333333333334
