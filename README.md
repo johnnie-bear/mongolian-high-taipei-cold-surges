@@ -4,7 +4,7 @@
 
 **Do more southward-moving highs mean more cold surges in Taipei?** In 42 winters from 1979/80 through 2020/21, the mean number of Southward highs per winter rose from 2.09 to 3.53 between the two study periods. Independent cold surge onsets fell from 5.04 to 3.32 per winter. The two counts showed little linear association from winter to winter (r = −0.180, p = 0.255).
 
-[Read the 95-page supplement](supplement/Supplementary_Material.pdf) · [Explore 60 figures](supplement/Figure_Index.md) · [逐圖中文解讀](supplement/All_Figures_Interpretation_zh.md) · [Data dictionary](data/README.md) · [Methods and reproduction](docs/README.md)
+[Read the 95-page supplement](supplement/Supplementary_Material.pdf) · [Explore 60 figures](supplement/Figure_Index.md) ·(supplement/All_Figures_Interpretation_zh.md) · [Data dictionary](data/README.md) · [Methods and reproduction](docs/README.md)
 
 ## How the temperature changed
 
